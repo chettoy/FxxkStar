@@ -32,6 +32,7 @@ EN | [中文](#for-chinese-users-中文说明)
 - [x] Show the list of chapters and the chapters with incomplete tasks
 - [x] Show download links for documents and live replay
 - [x] Synchronize video playback progress
+- [ ] Question bank answer lookup / 题库接口 (not implemented; add a question bank API endpoint that accepts a question ID and returns the correct answer, then configure the client to enable automatic answering)
 - [x] Quick view of after-class questions
 - [ ] Interactive question answering (not implemented)
 - [ ] Check-in reminders and message reminders (not implemented)
